@@ -23,25 +23,33 @@ I develop scripts that process spreadsheets, organize business data and automate
 
 ## Featured Projects
 
-### Research Brief Generator
-A Python workflow that uses AI to transform research material into structured analytical briefs.
+### [Daily Sales Reporter](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/Sales%20Reporter)
 
-**Technologies:** Python, Google Gemini API
+A Python automation tool that analyses sales CSV data, calculates key business metrics, checks stock levels against restock thresholds and sends a formatted sales report by email.
 
-### PDF Q&A
+**Demonstrates:** CSV processing, sales and inventory analysis, HTML email generation and Gmail SMTP delivery.
+
+**Technologies:** Python, pandas, CSV, HTML email, SMTP
+
+### [Research Brief Generator](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/Research%20Brief%20Generator)
+
+An AI-powered research workflow that gathers web sources, analyses findings and generates a structured PDF brief with a cover page, clickable contents, hyperlinks and references.
+
+**Demonstrates:** Web research, AI-assisted analysis, PDF generation and automated document production.
+
+**Technologies:** Python, Tavily, Google Gemini API, ReportLab
+
+### [PDF Q&A](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/PDF%20Q%26A)
+
 A document question-answering project that processes PDF files, creates embeddings and retrieves relevant information to answer questions.
 
 **Technologies:** Python, PyMuPDF, Google Gemini API
 
-### Football Scouting Intelligence
+### [Football Scouting Intelligence](https://github.com/G-Ouma/Specialization/tree/main/Football%20Scouting%20Intelligence)
+
 A football analytics application for exploring player statistics, comparing performances and supporting scouting decisions.
 
 **Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, JavaScript
-
-### Daily Sales Reporting
-Python-based reporting automation for processing business data and preparing recurring sales reports.
-
-**Technologies:** Python, pandas, email automation
 
 ## Who I Work With
 
