@@ -32,4 +32,7 @@ A Windows app that emails a shop owner yesterday's sales and low-stock alerts ev
 
 ### Get in touch
 
-I'm open to backend and data roles, and to freelance work on automation and AI tools. The best way to reach me is through [my GitHub](https://github.com/G-Ouma).
+I'm open to backend and data roles, and to freelance work on automation and AI tools.
+
+- Email: [geraldeouma@gmail.com](mailto:geraldeouma@gmail.com)
+- Phone and WhatsApp: +254 111 577 163
