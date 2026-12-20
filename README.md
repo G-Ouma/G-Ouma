@@ -1,95 +1,35 @@
-# Gerald Ouma | Python Automation & AI Developer
+# Gerald Ouma
 
-I build practical Python automation tools and AI-powered applications that help businesses reduce repetitive work, save time and improve everyday operations.
+I'm a Python developer in Nairobi, Kenya, working on backends, data pipelines and applied AI. I like building tools for real people with real problems: football scouts, small shop owners, freelancers and the teams around them.
 
-Based in Nairobi, Kenya.
+Two of my projects are finished products you can try today.
 
-## Services
+### What I've built
 
-### Automated Business Reports
-I help wholesale distributors and other operations-focused businesses automate sales and performance reporting using Python, pandas and scheduled email delivery.
+**[Football Scouting Intelligence](https://github.com/G-Ouma/Specialization/tree/main/Football%20Scouting%20Intelligence)** · [try it live](https://scouting-tool-13ok.onrender.com)  
+A scouting tool that finds the player a squad is missing. A manager picks a need, like more goals or a better goalkeeper, and gets the best fits across five competitions with plain-words scout reports, similar players in other leagues and a printable shortlist. Built on about 1,500 matches of StatsBomb event data.  
+`FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `pandas` `Gemini tool calling` `Render` `Neon`
 
-### Document Summarization
-I build tools that extract key information from lengthy PDF documents and turn it into structured summaries and research briefs using Python and generative AI.
+**[Daily Sales Reporter](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/Sales%20Reporter)** · [website](https://g-ouma.github.io/Specialization/) · [download](https://github.com/G-Ouma/Specialization/releases/latest)  
+A Windows app that emails a shop owner yesterday's sales and low-stock alerts every morning, straight from the Excel or CSV file they already keep. It has a setup wizard, a dashboard with charts, PDF export, an installer, a free trial and licence keys.  
+`PySide6` `pandas` `SQLite` `PyInstaller` `Inno Setup` `GitHub Actions`
 
-### AI Content Workflows
-I help marketing teams turn research and topic ideas into structured content, including blog drafts and social media posts, using Python and generative AI.
+**Also:** an [AI Proposal Assistant](https://github.com/G-Ouma/Specialization/tree/main/AI%20API%20Assistant/AI%20Proposal%20Assistant) that prices freelance jobs in code and lets Gemini write the words, a [Research Brief Generator](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/Research%20Brief%20Generator) that turns a topic into a referenced PDF, and [PDF Q&A](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/PDF%20Q%26A), which answers questions about a document with page references. Everything is in my [Specialization](https://github.com/G-Ouma/Specialization) repo.
 
-### AI-Powered Web Applications
-I build practical web applications that combine Python backends with AI features to address specific business workflows.
+### What I work with
 
-### Python Data Automation
-I develop scripts that process spreadsheets, organize business data and automate recurring tasks.
+**Backend:** Python, FastAPI, Flask, SQLAlchemy, Alembic  
+**Data:** PostgreSQL, SQLite, pandas, NumPy  
+**AI:** Gemini (tool calling, structured output, embeddings and retrieval)  
+**Desktop:** PySide6 (Qt)  
+**Shipping:** pytest, GitHub Actions, Render, Neon, PyInstaller
 
-## Featured Projects
+### How I work
 
-### [Daily Sales Reporter](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/Sales%20Reporter)
+- Every change goes through a pull request, and CI runs 500+ tests before it merges.
+- AI handles the language. Prices, scores and report figures are calculated in plain Python.
+- I write READMEs that say plainly what works, what doesn't yet, and what's next.
 
-A Python automation tool that analyses sales CSV data, calculates key business metrics, checks stock levels against restock thresholds and sends a formatted sales report by email.
+### Get in touch
 
-**Demonstrates:** CSV processing, sales and inventory analysis, HTML email generation and Gmail SMTP delivery.
-
-**Technologies:** Python, pandas, CSV, HTML email, SMTP
-
-### [Research Brief Generator](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/Research%20Brief%20Generator)
-
-An AI-powered research workflow that gathers web sources, analyses findings and generates a structured PDF brief with a cover page, clickable contents, hyperlinks and references.
-
-**Demonstrates:** Web research, AI-assisted analysis, PDF generation and automated document production.
-
-**Technologies:** Python, Tavily, Google Gemini API, ReportLab
-
-### [PDF Q&A](https://github.com/G-Ouma/Specialization/tree/main/Automation%20and%20Productivity/PDF%20Q%26A)
-
-A document question-answering project that processes PDF files, creates embeddings and retrieves relevant information to answer questions.
-
-**Technologies:** Python, PyMuPDF, Google Gemini API
-
-### [Football Scouting Intelligence](https://github.com/G-Ouma/Specialization/tree/main/Football%20Scouting%20Intelligence)
-
-A football analytics application for exploring player statistics, comparing performances and supporting scouting decisions.
-
-**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, JavaScript
-
-## Who I Work With
-
-I work with Kenyan businesses that want to reduce repetitive administrative and reporting work.
-
-My ideal clients include:
-
-- Wholesale distributors managing orders, stockists and inventory.
-- Marketing agencies producing content and communications for multiple clients.
-- SACCOs and microfinance groups managing member reporting and payment communication.
-- Small businesses handling recurring spreadsheet, document and email tasks.
-
-## How I Work
-
-1. Understand the business problem and the existing workflow.
-2. Identify tasks that can be automated.
-3. Build and test a practical solution using realistic sample data.
-4. Demonstrate the result and explain how the solution works.
-5. Provide documentation and agree on any ongoing support.
-
-I focus on solutions that are practical, understandable and maintainable.
-
-## Technical Stack
-
-**Languages:** Python, JavaScript, SQL
-
-**Backend:** FastAPI, Flask, SQLAlchemy
-
-**Data:** pandas, PostgreSQL
-
-**AI:** Google Gemini API, embeddings, document processing and AI-powered workflows
-
-**Tools:** Git, GitHub, VS Code
-
-## Ideal Client
-
-My ideal client is a founder or operations manager at a Kenyan wholesale, retail or services business with 5–50 employees. They spend too much time compiling reports, processing spreadsheets, preparing documents or communicating with customers and members. They want practical automation without having to hire an IT department. I work directly with them to understand the workflow, build a reliable solution, explain how it works and provide support under an agreed arrangement.
-
-## Location
-
-Nairobi, Kenya
-
-Available for freelance Python automation, document processing and AI integration projects.
+I'm open to backend and data roles, and to freelance work on automation and AI tools. The best way to reach me is through [my GitHub](https://github.com/G-Ouma).
